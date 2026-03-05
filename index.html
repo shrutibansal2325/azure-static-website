@@ -1,24 +1,94 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Azure Cloud Project</title>
+<title>Azure Static Website Project</title>
+
+<style>
+body{
+font-family: Arial;
+margin:0;
+background:#f4f6f9;
+text-align:center;
+}
+
+header{
+background:#0078D4;
+color:white;
+padding:20px;
+}
+
+section{
+padding:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+footer{
+background:#333;
+color:white;
+padding:15px;
+margin-top:30px;
+}
+</style>
+
 </head>
 
-<body style="text-align:center;font-family:Arial">
+<body>
 
-<h1>My Azure Static Website</h1>
+<header>
+<h1>Azure Static Website Hosting</h1>
+<p>Cloud Project using Microsoft Azure</p>
+</header>
 
-<p>This website is hosted on Microsoft Azure using Blob Storage.</p>
+<section>
 
-<h2>Services Used</h2>
+<div class="card">
+<h2>Project Overview</h2>
+<p>
+This project demonstrates how to deploy and host a static website using
+Microsoft Azure Blob Storage Static Website feature.
+</p>
+</div>
 
-<ul>
+<div class="card">
+<h2>Azure Services Used</h2>
+<ul style="list-style:none;">
 <li>Azure Storage Account</li>
-<li>Blob Storage</li>
+<li>Azure Blob Storage</li>
 <li>Static Website Hosting</li>
 </ul>
+</div>
 
-<p>Created by Shruti Bansal</p>
+<div class="card">
+<h2>Project Steps</h2>
+<p>
+1. Created Azure Storage Account<br>
+2. Enabled Static Website Hosting<br>
+3. Uploaded HTML files in $web container<br>
+4. Generated public endpoint URL<br>
+5. Successfully deployed the website
+</p>
+</div>
+
+<div class="card">
+<h2>Live Website</h2>
+<p>
+This website is hosted on Microsoft Azure Cloud.
+</p>
+</div>
+
+</section>
+
+<footer>
+<p>Created by Shruti Bansal | Azure Cloud Project</p>
+</footer>
 
 </body>
 </html>
